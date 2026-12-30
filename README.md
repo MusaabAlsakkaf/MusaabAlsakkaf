@@ -2,9 +2,7 @@
 
 I'm a Software Engineering graduate from Universiti Tenaga Nasional (UNITEN), Malaysia, currently based in Saudi Arabia.
 
-I enjoy understanding how applications work, building practical solutions and identifying ways to improve software quality and reliability.
-
-I'm interested in software development and quality assurance. I'm currently strengthening my JavaScript skills and exploring software testing methodologies, with a growing interest in test automation.
+I'm interested in software development, quality assurance and data analysis. I enjoy building practical applications, investigating problems and improving software reliability.
 
 **Open to entry-level opportunities in software development, QA and application support across Saudi Arabia.**
 
@@ -74,15 +72,3 @@ Technologies I've worked with through university projects, coursework, personal 
 **Bachelor of Computer Science (Software Engineering) (Hons)**  
 Universiti Tenaga Nasional (UNITEN), Malaysia  
 Graduated in 2026
-
-## Currently Learning
-
-- JavaScript and modern web development
-- Software testing fundamentals and quality assurance
-- Test case design, bug reporting and regression testing
-- Git and collaborative development workflows
-
-## Languages
-
-- Arabic — Native
-- English — Professional working proficiency
